@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Walla Walla Country Club",
+  "mapped": 0,
+  "lon": -118.3507302,
+  "id": "way-141692652",
+  "place": "Walla Walla, Washington",
+  "updated": 1796706302207,
+  "lat": 46.0421267,
+  "holes": 18
+ },
+ {
+  "name": "Veterans Memorial Golf Course",
+  "mapped": 0,
+  "lon": -118.3375551,
+  "id": "way-142438441",
+  "place": "Walla Walla, Washington",
+  "updated": 1796706262907,
+  "lat": 46.0816988,
+  "holes": 18
+ },
+ {
+  "name": "Milton-Freewater Municipal Golf Course",
+  "mapped": 0,
+  "lon": -118.3990353,
+  "id": "way-185819002",
+  "place": "Milton-Freewater, Oregon",
+  "updated": 1796706451747,
+  "lat": 45.9354282,
+  "holes": 18
+ },
+ {
+  "name": "Wine Valley Golf Club",
+  "mapped": 18,
+  "lon": -118.5030895,
+  "id": "way-436979104",
+  "place": "Washington",
+  "updated": 1796706338345,
+  "lat": 46.0585076,
+  "holes": 18
+ }
+]
